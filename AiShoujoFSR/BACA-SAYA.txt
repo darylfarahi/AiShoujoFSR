@@ -1,0 +1,17 @@
+1. BUILD SHADER
+   - Pasang Unity Editor 2018.2.21f1 (Unity download archive).
+   - Buat project 3D kosong, salin isi UnityBundle/Assets ke folder Assets project.
+   - Menu Tools > Build FSR Bundle. Hasilnya: Bundle/fsr1.unity3d
+   - Pastikan Console tidak menampilkan error shader.
+
+2. BUILD PLUGIN
+   - Pasang .NET SDK, buka terminal di folder Plugin, jalankan:  dotnet build -c Release
+   - Lokasi game lain:  dotnet build -c Release -p:GamePath="D:\...\AI-Shoujo"
+
+3. PASANG
+   - Buat folder BepInEx/plugins/AiShoujoFSR, isi dengan:
+     AiShoujoFSR.dll (dari Plugin/bin/Release/net46) dan fsr1.unity3d
+
+4. TES
+   - Tekan F1 di game, bagian "AI Shoujo FSR". Bandingkan Off vs Quality.
+   - Cek: warna sama, UI tajam, klik objek tepat, ganti map tidak layar hitam.
